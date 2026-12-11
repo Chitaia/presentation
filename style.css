@@ -9,6 +9,7 @@
 
 body{
   overflow-x: clip; 
+  background: linear-gradient(180deg, #F8FFFA 0%, #7ceb68 45%, #37f10d 100%);
 }
 
 header{
@@ -131,7 +132,7 @@ h4{
 
 .sico{
   display: inline-block;
-  background-color:rgb(76 252 15 /1); /*white*/
+  background-color: white;
   height: 500px auto;
   border-radius: 20px;
   margin: 0 auto;
@@ -178,7 +179,7 @@ h5{
   padding-bottom: 40px;
 }
 .almost {
-  background-color: rgb(76 252 15 / 1); /* white */
+  background-color: white; 
   border-radius: 20px;
   text-align: left;
   padding: 0 20px;
@@ -433,7 +434,52 @@ h2, h3, h5, .gallery, .pics, .row, .about, .sico,
 .reke, .reka, .reks, .raa {
   animation: comeUp 0.8s ease both;
 }
-
+.das{
+  border-radius: 20px;
+  text-align: center;
+  padding: 80px;
+}
+.fafu{
+  flex-direction: column;
+  display: flex;
+  gap: 20px;
+}
+.saxeli{
+  font-size: 21px;
+}
+.saqme{
+  color: black;
+  font-size: 60px;
+}
+.shesa{
+  background-color: #f4f4f4;
+  border-radius: 20px;
+  text-align: left;
+  padding: 80px;
+  padding-left: 50px;
+  padding-bottom: 40px;
+}
+.shes{
+  font-size: 25px;
+}
+.isto{
+  max-width: 70%;
+}
+.rafa{
+  background-color: #f4f4f4;
+  border-radius: 20px;
+  text-align: left;
+  padding: 80px;
+  padding-left: 50px;
+  padding-bottom: 40px;
+}
+.fuu{
+  font-size: 25px;
+}
+.oee{
+  max-width: 70%;
+  padding-bottom: 40px;
+}
 @media (max-width: 768px){
 h2{
   font-size: 60px;
