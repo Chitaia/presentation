@@ -524,3 +524,426 @@ h2{
     animation-range: entry 0% entry 40%;
   }
 }
+@media (max-width: 1024px) {
+
+  h2 {
+    font-size: clamp(45px, 7vw, 70px);
+    padding: 0 15px;
+  }
+
+  .pics {
+    max-width: 45%;
+    margin: 15px;
+  }
+
+  .about,
+  .sico {
+    width: calc(100% - 30px);
+  }
+
+  .bottom-aside img {
+    height: 450px;
+  }
+
+  .row {
+    gap: 15px;
+  }
+
+  .murals,
+  .fest,
+  .works {
+    font-size: 24px;
+  }
+
+  .gey {
+    height: auto;
+  }
+
+  .geyyy {
+    font-size: 42px;
+  }
+
+  .raa {
+    margin-left: 0;
+  }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+
+  header {
+    margin: 12px;
+    padding: 15px;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  /* MAIN TITLE */
+
+  h2 {
+    font-size: clamp(32px, 8vw, 55px);
+    letter-spacing: 1px;
+    line-height: 1.2;
+    padding: 15px;
+    transform: none;
+  }
+
+  /* BUTTON */
+
+  aside {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  button {
+    margin-bottom: 35px;
+    max-width: 200px;
+  }
+
+  /* IMAGES */
+
+  body > img {
+    width: calc(100% - 24px);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+  }
+
+  /* PORTFOLIO */
+
+  h3 {
+    font-size: 38px;
+    margin: 35px 0;
+  }
+
+  .pics {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto 35px;
+    padding: 0 15px;
+  }
+
+  .pics img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .name {
+    font-size: 17px;
+    margin-top: 8px;
+  }
+
+  /* ABOUT */
+
+  .about {
+    width: calc(100% - 24px);
+    height: auto;
+    min-height: 230px;
+    padding: 30px 22px;
+    align-items: flex-start;
+  }
+
+  h4 {
+    font-size: 34px;
+  }
+
+  .h4 {
+    font-size: 17px;
+  }
+
+  .sico {
+    width: calc(100% - 24px);
+    height: auto;
+    padding: 25px 20px;
+  }
+
+  .vision {
+    font-size: 17px;
+    padding-top: 10px;
+  }
+
+  .story {
+    font-size: 18px;
+    line-height: 1.6;
+    padding-bottom: 10px;
+  }
+
+  /* BOTTOM IMAGES */
+
+  .bottom-aside {
+    flex-direction: column;
+    padding: 0 12px;
+    gap: 15px;
+    margin: 25px auto;
+  }
+
+  .bottom-aside img {
+    width: 100%;
+    max-width: 100%;
+    height: 260px;
+    object-fit: cover;
+  }
+
+  /* GALLERY */
+
+  .almost {
+    margin: 0 12px;
+    padding: 25px 18px;
+  }
+
+  .gallery {
+    font-size: 17px;
+  }
+
+  h5 {
+    font-size: 36px;
+    padding-bottom: 25px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0;
+  }
+
+  .murals,
+  .fest,
+  .works {
+    flex: none;
+    max-width: 100%;
+    font-size: 23px;
+  }
+
+  .murals1,
+  .fest1,
+  .works1 {
+    flex: none;
+    max-width: 100%;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* CONTACT SECTION */
+
+  .jandaba {
+    flex-direction: column;
+    padding: 0 12px;
+    gap: 20px;
+  }
+
+  .gey {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 25px 20px;
+  }
+
+  .geyy {
+    font-size: 17px;
+  }
+
+  .geyyy {
+    display: block;
+    font-size: 35px;
+    margin: 15px 0;
+  }
+
+  .geyyyy {
+    font-size: 16px;
+    padding-left: 0;
+    line-height: 1.6;
+  }
+
+  .informacia {
+    width: 100%;
+    padding: 0;
+  }
+
+  .contact-form {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .field {
+    margin-bottom: 15px;
+  }
+
+  /* FOOTER */
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 12px;
+    padding: 25px 20px;
+    gap: 20px;
+  }
+
+  h6 {
+    font-size: 38px;
+    padding: 10px 0 25px;
+  }
+
+  footer .painting {
+    width: 100%;
+    max-width: 247px;
+    height: auto;
+    margin: 0;
+  }
+
+  footer .fexi {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .xaxvi,
+  .xaxvi1,
+  .xaxvi2 {
+    padding: 15px 0;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .social-icons {
+    justify-content: flex-start;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  /* SECOND PAGE GRID */
+
+  main {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .raa {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    margin: 0;
+  }
+
+  .reke,
+  .reka,
+  .reks {
+    padding: 20px;
+    margin: 10px 0;
+  }
+
+  .reka {
+    font-size: 42px;
+  }
+
+  .reks {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* OTHER SECTIONS */
+
+  .das,
+  .shesa,
+  .rafa {
+    padding: 30px 20px;
+  }
+
+  .saqme {
+    font-size: 38px;
+  }
+
+  .shes,
+  .fuu {
+    font-size: 19px;
+  }
+
+  .isto,
+  .oee {
+    max-width: 100%;
+  }
+
+}
+
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 400px) {
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  h3 {
+    font-size: 32px;
+  }
+
+  h4 {
+    font-size: 29px;
+  }
+
+  h5 {
+    font-size: 30px;
+  }
+
+  .geyyy {
+    font-size: 29px;
+  }
+
+  .contact-form {
+    padding: 15px;
+  }
+
+  .reka {
+    font-size: 34px;
+  }
+
+}
